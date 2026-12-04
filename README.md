@@ -1,2 +1,1 @@
-# midzone.lifestyle
-Lifestyle
+
