@@ -149,5 +149,67 @@
     return gsap.from(sel + ' .wi', { yPercent: 115, rotate: opts.rotate ?? 6, skewY: opts.skew || 0, duration: opts.duration || 1.05, ease: 'expo.out', stagger: opts.stagger || .07, delay: opts.delay || 0, scrollTrigger: opts.trigger ? { trigger: opts.trigger, start: opts.start || 'top 70%' } : undefined });
   }
 
-  window.MZFX = { FX, reduce, $, $$, i18n, split, particles, blob, blobPath, smooth, wavePath, liquid, horizontal, reveals, kinetic, hb };
+
+  // ---------- dictionary translator for pages written in English (no data-* attributes needed) ----------
+  // dict: { "English text": { ms: "...", zh: "..." } }, patterns: [[/regex/, (lang, m) => string]]
+  // Text is matched after trimming and collapsing spaces. Anything not found stays in English.
+  // Elements with class .kt are translated whole, then split for kinetic type.
+  function dictI18n(opts) {
+    const key = opts.key || 'mzLang', dict = opts.dict || {}, pats = opts.patterns || [];
+    let lang = 'en';
+    try { lang = localStorage.getItem(key) || ((navigator.language || '').startsWith('zh') ? 'zh' : (navigator.language || '').startsWith('ms') ? 'ms' : 'en'); } catch (e) {}
+    if (!['en', 'ms', 'zh'].includes(lang)) lang = 'en';
+    const norm = t => t.replace(/\s+/g, ' ').trim();
+    const swap = t => (window.MZ_SWAP ? window.MZ_SWAP(t) : t);
+    function tr(en) {
+      if (lang === 'en' || !en) return swap(en);
+      const d = dict[en]; if (d && d[lang] != null) return swap(d[lang]);
+      for (const [re, fn] of pats) { const m = en.match(re); if (m) { const v = fn(lang, m, tr); if (v != null) return swap(v); } }
+      return swap(en);
+    }
+    const ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
+    const skip = n => { const p = n.parentNode; return !p || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(p.nodeName) || (p.closest && p.closest('.kt,.mz-bar,[data-noi18n]')); };
+    function doText(n) {
+      if (skip(n)) return;
+      if (n.__out === undefined || n.nodeValue !== n.__out) { // new or changed by the page: remember its English
+        const v = n.nodeValue; if (!/[A-Za-z]/.test(v)) { n.__out = v; return; }
+        n.__en = norm(v); n.__lead = v.match(/^\s*/)[0]; n.__trail = v.match(/\s*$/)[0];
+      }
+      if (n.__en == null) return;
+      const out = n.__lead + tr(n.__en) + n.__trail; n.__out = out; if (n.nodeValue !== out) n.nodeValue = out;
+    }
+    function doEl(el) {
+      if (el.closest && el.closest('[data-noi18n],.mz-bar')) return;
+      el.__ena = el.__ena || {}; el.__outa = el.__outa || {};
+      for (const a of ATTRS) { const v = el.getAttribute(a); if (v == null) continue;
+        if (el.__outa[a] !== v) el.__ena[a] = norm(v);
+        const out = tr(el.__ena[a]); el.__outa[a] = out; if (v !== out) el.setAttribute(a, out); }
+      if (el.classList && el.classList.contains('kt')) {
+        if (el.__out === undefined || el.textContent !== el.__out) el.__en = norm(el.textContent);
+        const out = tr(el.__en); el.textContent = out; split(el, lang); el.__out = el.textContent;
+      }
+    }
+    function walk(node) {
+      if (node.nodeType === 3) return doText(node);
+      if (node.nodeType !== 1) return;
+      doEl(node);
+      const tw = document.createTreeWalker(node, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT); let n;
+      while ((n = tw.nextNode())) { if (n.nodeType === 3) doText(n); else doEl(n); }
+    }
+    const api = {
+      get lang() { return lang; }, tr,
+      refresh() { root.lang = lang === 'zh' ? 'zh' : lang; walk(document.body); $$('.lang button').forEach(b => b.classList.toggle('on', b.dataset.l === lang)); if (opts.onRender) opts.onRender(lang); },
+      set(l) { lang = l; try { localStorage.setItem(key, l); } catch (e) {} api.refresh(); if (opts.onChange) opts.onChange(l); },
+    };
+    new MutationObserver(ms => { for (const m of ms) {
+      if (m.type === 'characterData') doText(m.target);
+      else if (m.type === 'attributes') { if (ATTRS.includes(m.attributeName)) doEl(m.target); }
+      else m.addedNodes.forEach(walk);
+    } }).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
+    $$('.lang button').forEach(b => b.addEventListener('click', () => api.set(b.dataset.l)));
+    window.MZ_I18N = api;
+    return api;
+  }
+
+  window.MZFX = { FX, reduce, $, $$, i18n, dictI18n, split, particles, blob, blobPath, smooth, wavePath, liquid, horizontal, reveals, kinetic, hb };
 })();
