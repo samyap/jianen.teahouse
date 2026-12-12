@@ -1,419 +1,329 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh">
 <head>
 <meta charset="UTF-8">
+<script>if(/[?&]d=/.test(location.search))document.documentElement.classList.add("mz-wait")</script><style>.mz-wait body{opacity:0}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>建恩茶 JIAN EN Tea House | 武夷岩茶 · 安溪铁观音 · 漳平水仙 | Cheras KL</title>
-<meta name="description" content="JIAN EN 建恩茶 — authentic Fujian oolong in Kuala Lumpur. Wuyi rock tea Da Hong Pao, Rou Gui, Shui Xian, Anxi Tieguanyin and Zhangping Shuixian, charcoal-roasted by traditional craft. Visit us at EkoCheras Mall or order on WhatsApp.">
-<meta name="keywords" content="建恩茶, Jian En tea, 武夷岩茶, 大红袍, 肉桂, 水仙, 铁观音, 漳平水仙, oolong tea Malaysia, tea shop Cheras, Chinese tea Kuala Lumpur">
-<meta property="og:title" content="建恩茶 JIAN EN — Authentic Fujian Oolong">
-<meta property="og:description" content="Wuyi rock tea, Anxi Tieguanyin and Zhangping Shuixian at EkoCheras Mall, Kuala Lumpur.">
-<meta property="og:image" content="assets/tea/leaves.webp">
+<meta name="description" content="JIAN EN 建恩茶: hand-picked Wuyi rock tea (Da Hong Pao, Rou Gui, Shui Xian), Anxi Tieguanyin and Zhangping Shuixian. Tea house at EkoCheras Mall, Kuala Lumpur. Order on WhatsApp.">
+<meta property="og:title" content="建恩茶 JIAN EN Tea House">
+<meta property="og:description" content="Fujian oolong, poured for you in Kuala Lumpur.">
+<meta property="og:image" content="assets/tea/da-hong-pao.webp">
 <meta name="theme-color" content="#1c2226">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Store",
-  "name":"JIAN EN 建恩茶",
-  "description":"Authentic Fujian oolong tea: Wuyi rock tea, Anxi Tieguanyin and Zhangping Shuixian.",
-  "telephone":"+60146551155",
-  "email":"midzone8888@gmail.com",
-  "address":{"@type":"PostalAddress","streetAddress":"Lot F57 & F58, First Floor, EkoCheras Mall, No. 693, Batu 5, Jalan Cheras","postalCode":"56000","addressLocality":"Kuala Lumpur","addressCountry":"MY"},
-  "sameAs":["https://www.facebook.com/midzonestore","https://www.instagram.com/midzone.lifestyle","https://www.tiktok.com/@sainty_87"]
-}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+/* JIAN EN tea house. Mountain mist greys, dark slate, warm tea amber, a little gold.
+   Motion: steam and drifting leaves, parallax mountain layers, a flight through the mountains (zoom) into an ink-drop
+   mask, the collection as a sideways scroll, a proverb that fills with ink as you scroll, a pinned craft story,
+   tea that rises into the next section (liquid), a morphing ink blot. */
 :root{
   --mist1:#a9bcc6; --mist2:#7f97a4; --slate:#3d4f5a; --ink:#1c2226; --panel:#24292d; --panel2:#2c3236;
-  --cream:#f2ede4; --muted:#a7b0b5; --gold:#c9a46a; --gold2:#e2c48f; --line:rgba(242,237,228,.14);
+  --cream:#f2ede4; --paper:#f7f4ee; --muted:#a7b0b5; --gold:#c9a46a; --gold2:#e2c48f; --tea:#b0662e; --tea2:#d39553;
+  --line:rgba(242,237,228,.14);
+  --serif:"EB Garamond","Noto Serif SC",Georgia,serif; --brush:"Ma Shan Zheng","Noto Serif SC",serif; --hh:74px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{font-family:'Inter','Noto Serif SC',system-ui,sans-serif;background:var(--ink);color:var(--cream);line-height:1.65;overflow-x:clip;font-weight:300}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1180px,90%);margin:0 auto}
-.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;letter-spacing:-.01em}
-.zh{font-family:'Noto Serif SC',serif}
-.lbl{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.lbl b{display:block;color:var(--cream);font-weight:500;margin-top:2px}
-section{position:relative}
+html{-webkit-text-size-adjust:100%}
+body{font:400 18px/1.65 var(--serif);color:var(--cream);background:var(--ink);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.005em}
+html:lang(zh) body{line-height:1.85}
+p{max-width:58ch}
+.kt .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.kt .wi{display:inline-block;will-change:transform}
+.zhn{font-family:var(--brush);letter-spacing:.04em}
 
-/* header */
-header{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,backdrop-filter .4s}
-header.s{background:rgba(28,34,38,.78);backdrop-filter:blur(14px)}
-header:not(.s){color:var(--ink)}
-header:not(.s) .brand small{color:rgba(28,34,38,.6)}
-header:not(.s) .wa-mini{border-color:rgba(28,34,38,.3)}
-header:not(.s) .burger{color:var(--ink)}
-.nav{height:78px;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:baseline;gap:10px}
-.brand .zh{font-size:1.35rem;font-weight:700;letter-spacing:.12em}
-.brand small{font-size:.66rem;letter-spacing:.3em;color:var(--muted)}
-.nav ul{display:flex;gap:34px;list-style:none;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase}
-.nav ul a{opacity:.78;transition:opacity .3s}.nav ul a:hover{opacity:1}
-.nav .wa-mini{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--line);padding:10px 18px;border-radius:999px;transition:background .3s,color .3s}
-.nav .wa-mini:hover{background:var(--cream);color:var(--ink)}
-.burger{display:none;background:none;border:0;color:var(--cream);font-size:1.5rem;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:10px;font:500 17px/1 var(--serif);text-decoration:none;border:0;cursor:pointer;padding:15px 24px;border-radius:2px;transition:background .2s,color .2s}
+.btn-gold{background:var(--gold);color:var(--ink)}.btn-gold:hover{background:var(--gold2)}
+.btn-line{color:var(--cream);box-shadow:inset 0 0 0 1px rgba(242,237,228,.5)}.btn-line:hover{background:var(--cream);color:var(--ink)}
 
-/* hero */
-.hero{height:100vh;min-height:680px;overflow:hidden;background:linear-gradient(180deg,#c3d1d8 0%,#a3b6c0 38%,#7f97a4 62%,#4a5d68 100%)}
-.hero svg.mtn{position:absolute;left:0;width:100%;height:auto;will-change:transform}
-.m1{bottom:26%}.m2{bottom:12%}.m3{bottom:-2%}
-.fog{position:absolute;left:-50%;width:200%;height:180px;background:radial-gradient(closest-side,rgba(255,255,255,.55),rgba(255,255,255,0));filter:blur(18px);animation:drift 38s linear infinite;pointer-events:none}
-.f1{bottom:34%;opacity:.7}.f2{bottom:16%;animation-duration:52s;animation-direction:reverse;opacity:.55}.f3{bottom:-4%;animation-duration:64s;opacity:.45}
-@keyframes drift{from{transform:translateX(0)}to{transform:translateX(25%)}}
-.hero-top{position:absolute;top:110px;left:0;right:0}
-.hero-top .wrap{display:flex;justify-content:space-between}
-.hero-top .lbl{color:rgba(28,34,38,.6)}.hero-top .lbl b{color:var(--ink)}
-.hero-inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:40px}
-.hero h1{font-size:clamp(3.2rem,9vw,7.6rem);line-height:.98;color:#fff;text-shadow:0 10px 40px rgba(28,34,38,.25)}
-.hero h1 span{display:block;opacity:0;transform:translateY(30px);animation:up 1.2s cubic-bezier(.2,.8,.2,1) forwards}
-.hero h1 span:nth-child(2){animation-delay:.18s;color:rgba(255,255,255,.72)}
-.hero .zh-sub{margin-top:22px;font-size:clamp(1rem,2vw,1.25rem);letter-spacing:.42em;color:#fff;opacity:0;animation:up 1.2s .4s forwards}
-@keyframes up{to{opacity:1;transform:none}}
-/* booking-style selector */
-.picker{position:absolute;left:0;right:0;margin:0 auto;bottom:44px;width:min(860px,90%);display:grid;grid-template-columns:1fr 1fr auto;background:rgba(28,34,38,.72);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:4px;opacity:0;animation:up 1.2s .7s forwards}
-.picker label{display:block;padding:16px 22px;border-right:1px solid var(--line);cursor:pointer}
-.picker label .lbl{display:block;margin-bottom:4px}
-.picker select{width:100%;background:none;border:0;color:var(--cream);font:400 .95rem 'Inter','Noto Serif SC';appearance:none;cursor:pointer;outline:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 10px) 55%,calc(100% - 5px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:24px}
-.picker select option{background:var(--panel);color:var(--cream)}
-.picker button{border:0;background:var(--cream);color:var(--ink);font:500 .78rem 'Inter';letter-spacing:.2em;text-transform:uppercase;padding:0 30px;cursor:pointer;display:flex;align-items:center;gap:12px;transition:background .3s}
-.picker button:hover{background:var(--gold2)}
-.scroll-cue{position:absolute;bottom:14px;left:50%;width:1px;height:24px;background:rgba(255,255,255,.6);animation:cue 2s infinite}
-@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+header{position:fixed;left:0;right:0;top:var(--mzbar,0px);z-index:60;height:var(--hh);transition:background .4s;background:rgba(28,34,38,.82);backdrop-filter:blur(10px)}
+header.solid{background:rgba(28,34,38,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;gap:26px;height:100%}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;margin-right:auto}
+.brand b{font:400 30px/1 var(--brush);color:var(--cream)}
+.brand small{font-size:13px;letter-spacing:.24em;color:var(--gold2)}
+.menu{display:flex;gap:24px;list-style:none;font-size:16.5px}
+.menu a{text-decoration:none;opacity:.8}.menu a:hover{opacity:1;color:var(--gold2)}
+.lang{display:flex;flex:none;border:1px solid var(--line);padding:2px}
+.lang button{font:500 13.5px/1 var(--serif);border:0;background:none;color:var(--muted);padding:8px 10px;cursor:pointer;white-space:nowrap}
+.lang button.on{background:var(--gold);color:var(--ink)}
+.nav .btn{padding:11px 16px;font-size:15.5px}
 
-/* intro */
-.intro{padding:140px 0 110px;text-align:center}
-.intro .zh-quote{font-size:clamp(1.5rem,3.4vw,2.4rem);line-height:1.6;letter-spacing:.08em;max-width:860px;margin:24px auto 26px}
-.intro p{color:var(--muted);max-width:620px;margin:0 auto}
-.vline{width:1px;height:70px;background:linear-gradient(var(--gold),transparent);margin:0 auto 30px}
+/* 1. hero: mountains, fog, steam, leaves */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(180deg,#d6e0e4 0%,#b5c6ce 45%,#93a9b5 100%);color:var(--ink)}
+.mtn{position:absolute;left:-5%;width:110%;bottom:0;transform-origin:50% 100%}
+.mtn.m1{height:62%}.mtn.m2{height:46%}.mtn.m3{height:30%}
+.fog{position:absolute;left:-20%;right:-20%;height:30%;background:radial-gradient(closest-side,rgba(255,255,255,.65),rgba(255,255,255,0));filter:blur(10px)}
+.fog.f1{top:38%}.fog.f2{top:58%;opacity:.7}
+#steam,#leaves{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.hero-in{position:relative;z-index:4;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:calc(var(--hh) + var(--mzbar,0px)) 20px 120px}
+.hero .over{font-size:15px;letter-spacing:.2em;color:var(--slate);margin-bottom:14px}
+.hero h1{font-size:clamp(56px,9.5vw,150px);color:var(--ink);line-height:.95}
+.hero h1 em{font-style:italic;color:var(--slate)}
+.hero .sub{font:400 clamp(22px,2.6vw,32px)/1.3 var(--brush);color:var(--slate);margin-top:16px;letter-spacing:.12em}
+.picker{position:absolute;z-index:5;left:50%;bottom:34px;transform:translateX(-50%);display:flex;gap:10px;align-items:flex-end;background:rgba(28,34,38,.86);backdrop-filter:blur(8px);padding:14px;color:var(--cream);width:min(820px,calc(100% - 30px))}
+.picker label{flex:1;display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted)}
+.picker select{font:400 16px var(--serif);background:var(--panel2);color:var(--cream);border:1px solid var(--line);padding:11px 10px}
+.picker button{font:500 17px var(--serif);background:var(--gold);color:var(--ink);border:0;padding:12px 22px;cursor:pointer;white-space:nowrap}
+.inkmask{position:absolute;inset:0;z-index:8;background:var(--ink);color:var(--cream);display:none;place-items:center;text-align:center;padding:0 20px;clip-path:circle(0% at 50% 50%)}
+.fx .inkmask{display:grid}
+.inkmask .zq{font:400 clamp(34px,5vw,64px)/1.5 var(--brush);letter-spacing:.08em}
+html:not(:lang(zh)) .zq{font-family:var(--serif);font-style:italic;letter-spacing:0;line-height:1.25}
+.inkmask p{margin:18px auto 0;color:var(--muted);font-size:19px}
 
-/* origins */
-.origins{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.origin{background:var(--ink);padding:44px 34px;position:relative;overflow:hidden;transition:background .5s}
-.origin:hover{background:var(--panel)}
-.origin .num{font-family:'Playfair Display';font-style:italic;font-size:4.2rem;color:rgba(201,164,106,.22);line-height:1;position:absolute;right:26px;top:22px}
-.origin h3{font-family:'Noto Serif SC';font-size:1.6rem;font-weight:600;letter-spacing:.1em;margin:14px 0 4px}
-.origin .en{font-family:'Playfair Display';font-style:italic;color:var(--gold2);margin-bottom:14px}
-.origin p{color:var(--muted);font-size:.92rem}
+/* 2. intro + origins */
+.intro{padding:120px 0 60px;text-align:center}
+.intro .zq{font:400 clamp(28px,3.6vw,46px)/1.6 var(--brush);letter-spacing:.06em}
+.intro p{margin:20px auto 0;color:var(--muted);font-size:19px}
+.fx .intro .zq{display:none}
+.origins{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin:80px 0 40px}
+.origin{padding:34px 28px 10px;border-left:1px solid var(--line);position:relative}
+.origin:first-child{border-left:0}
+.origin .zhn{font-size:52px;color:var(--cream);line-height:1.1}
+.origin .en{color:var(--gold2);font-size:17px;margin:2px 0 12px;font-style:italic}
+.origin p{color:var(--muted);font-size:16.5px}
+.origin .no{position:absolute;right:20px;top:20px;font-size:14px;color:var(--slate)}
 
-/* collection */
-.collection{padding:130px 0 60px}
-.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
-.sec-head h2{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1}
-.sec-head h2 .zh{display:block;font-style:normal;font-size:.42em;letter-spacing:.3em;color:var(--gold2);margin-top:14px;font-weight:400}
-.sec-head p{max-width:400px;color:var(--muted);font-size:.95rem}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:34px}
-.filters button{background:none;border:1px solid var(--line);color:var(--muted);padding:10px 18px;border-radius:999px;font:400 .82rem 'Inter','Noto Serif SC';cursor:pointer;transition:all .3s}
-.filters button.on,.filters button:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
-.teas{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.tea{background:var(--panel);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;border:1px solid rgba(255,255,255,.04)}
-.tea:hover{transform:translateY(-10px);box-shadow:0 40px 70px -40px rgba(0,0,0,.9)}
-.tea.hide{display:none}
-.tea-top{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line)}
-.tea-img{aspect-ratio:4/3;position:relative;overflow:hidden;background:radial-gradient(120% 100% at 50% 100%,#3b4a52,#20272b)}
-.tea-img img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.tea:hover .tea-img img{transform:scale(1.07)}
-.tea-img .art{position:absolute;inset:0;display:grid;place-items:center}
-.tea-img .art svg{width:58%;height:auto;filter:drop-shadow(0 20px 30px rgba(0,0,0,.45));transition:transform 1s}
-.tea:hover .tea-img .art svg{transform:translateY(-6px) rotate(-3deg)}
-.tea-body{padding:24px 22px 26px;display:flex;flex-direction:column;flex:1}
-.tea h3{font-family:'Noto Serif SC';font-size:1.45rem;font-weight:600;letter-spacing:.08em}
-.tea .en{font-family:'Playfair Display';font-style:italic;color:var(--gold2);font-size:1.05rem;margin:2px 0 12px}
-.tea .tag{font-family:'Noto Serif SC';font-size:.9rem;color:var(--cream);margin-bottom:12px;opacity:.9}
-.tea p{color:var(--muted);font-size:.9rem;margin-bottom:16px}
-.notes{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.notes span{font-size:.72rem;letter-spacing:.08em;padding:5px 11px;border:1px solid var(--line);border-radius:999px;color:var(--cream)}
-.row{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line);font-size:.82rem}
-.row span:first-child{color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-size:.68rem;padding-top:2px}
-.row span:last-child{text-align:right;max-width:65%}
-.tea .order{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:16px;border-top:1px solid var(--line);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase}
-.tea .order:hover{color:var(--gold2)}
-.tea .order i{font-style:normal;transition:transform .3s}.tea .order:hover i{transform:translateX(6px)}
+/* 3. collection: sideways */
+.collection{overflow:hidden;background:var(--panel)}
+.cwrap{padding:100px 0}
+.fx .cwrap{height:calc(100svh - var(--hh) - var(--mzbar,0px));display:flex;flex-direction:column;justify-content:center;padding:0}
+.chead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:24px}
+.chead h2{font-size:clamp(40px,5vw,68px)}
+.chead h2 .zhn{font-size:.7em;margin-left:12px;color:var(--gold2)}
+.chead p{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.filters button{font:400 15.5px var(--serif);background:none;color:var(--muted);border:1px solid var(--line);padding:8px 14px;cursor:pointer}
+.filters button.on{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.ttrack{display:flex;gap:24px;padding:0 max(20px,calc((100vw - 1160px)/2));width:max-content}
+.no-fx .ttrack,.reduce .ttrack{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px}
+.tea{flex:none;width:min(360px,80vw);background:var(--ink);border:1px solid var(--line);display:flex;flex-direction:column;scroll-snap-align:start;transition:opacity .4s,filter .4s}
+.tea.dim{opacity:.25;filter:grayscale(1)}
+.tea .im{position:relative;aspect-ratio:4/3;overflow:hidden}
+.tea .im img{width:100%;height:100%;object-fit:cover}
+.tea .org{position:absolute;left:12px;top:12px;z-index:4;font-size:13.5px;background:rgba(28,34,38,.8);padding:4px 10px;color:var(--gold2)}
+.tea .bd{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.tea h3{font:400 30px/1.2 var(--brush);letter-spacing:.04em}
+.tea .en{font-style:italic;color:var(--gold2);margin-bottom:8px}
+.tea .tag{font-size:15px;color:var(--mist1);margin-bottom:8px}
+.tea p{font-size:16px;color:var(--muted);margin-bottom:12px}
+.tea .notes{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tea .notes span{font-size:13.5px;border:1px solid var(--line);padding:3px 9px;color:var(--cream)}
+.tea .for{font-size:14.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-bottom:16px}
+.tea .go{margin-top:auto;align-self:flex-start;text-decoration:none;font-size:16px;color:var(--ink);background:var(--gold);padding:10px 16px}
 
-/* proverb band */
-.proverb{margin:80px 0 0;padding:120px 0;text-align:center;background:linear-gradient(180deg,var(--ink),#283238 50%,var(--ink));overflow:hidden}
-.proverb .big{font-family:'Noto Serif SC';font-size:clamp(2rem,6vw,4.4rem);letter-spacing:.24em;font-weight:600;line-height:1.5}
-.proverb .big em{font-style:normal;color:var(--gold2)}
-.proverb p{color:var(--muted);margin-top:18px;font-family:'Playfair Display';font-style:italic;font-size:1.15rem}
+/* 4. proverb: ink fills the characters as you scroll */
+.proverb{padding:140px 0;text-align:center;background:var(--paper);color:var(--ink)}
+.proverb .big{font:400 clamp(54px,9vw,130px)/1.3 var(--brush);letter-spacing:.06em}
+.proverb .big span{color:rgba(28,34,38,.12)}
+.no-fx .proverb .big span,.reduce .proverb .big span{color:var(--ink)}
+.proverb .big em{font-style:normal;color:var(--tea)}
+.proverb p{margin:24px auto 0;color:var(--slate);font-style:italic}
 
-/* craft */
-.craft{padding:130px 0}
-.craft-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.craft-img{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/5;background:radial-gradient(100% 100% at 50% 80%,#f1ebe0,#d9cfbf)}
-.craft-img img{width:100%;height:100%;object-fit:contain;padding:8%;transition:transform 8s ease}
-.craft-img:hover img{transform:scale(1.06)}
-.craft-img .cap{position:absolute;left:0;right:0;bottom:0;padding:22px;background:linear-gradient(transparent,rgba(28,34,38,.8));font-size:.7rem;letter-spacing:.24em;text-transform:uppercase}
-.craft h2{font-size:clamp(2.4rem,5vw,3.8rem);line-height:1.05;margin:14px 0 26px}
-.steps{list-style:none;border-top:1px solid var(--line)}
-.steps li{display:grid;grid-template-columns:60px 1fr;gap:10px;padding:22px 0;border-bottom:1px solid var(--line)}
-.steps .n{font-family:'Playfair Display';font-style:italic;color:var(--gold);font-size:1.4rem}
-.steps h4{font-family:'Noto Serif SC';font-size:1.15rem;font-weight:600;letter-spacing:.06em}
-.steps p{color:var(--muted);font-size:.9rem}
+/* 5. craft: pinned picture, three steps */
+.craft{padding:110px 0}
+.craft .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.cstage{position:sticky;top:calc(var(--hh) + var(--mzbar,0px) + 40px);height:min(560px,72vh)}
+.cstage .pic{position:absolute;inset:0;overflow:hidden;opacity:0;transition:opacity .8s}
+.cstage .pic.on{opacity:1}
+.cstage .pic img{width:100%;height:100%;object-fit:cover}
+.cstage svg.blot{position:absolute;right:-50px;bottom:-50px;width:200px;height:200px;z-index:3;opacity:.9}
+.cstage svg.blot path{fill:var(--gold)}
+.craft h2{font-size:clamp(40px,5vw,64px);margin-bottom:30px}
+.cstep{min-height:52vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--line);padding:30px 0}
+.cstep .n{font-style:italic;color:var(--gold2);font-size:20px}
+.cstep h3{font-size:clamp(28px,3vw,38px);margin:6px 0 10px}
+.cstep h3 .zhn{display:block;font-size:.8em;color:var(--mist1)}
+.cstep p{color:var(--muted)}
 
-/* benefits */
-.benefits{padding:20px 0 120px}
-.ben{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.ben div{padding:34px 30px;border:1px solid var(--line);border-radius:6px;transition:border-color .4s,background .4s}
-.ben div:hover{border-color:var(--gold);background:rgba(201,164,106,.05)}
-.ben .ic{font-size:1.6rem;margin-bottom:16px}
-.ben h4{font-family:'Noto Serif SC';font-size:1.2rem;font-weight:600;margin-bottom:2px}
-.ben .en{font-family:'Playfair Display';font-style:italic;color:var(--gold2);margin-bottom:10px}
-.ben p{color:var(--muted);font-size:.9rem}
-.small-note{font-size:.72rem;color:rgba(167,176,181,.7);margin-top:20px}
+/* 6. benefits: tea rises from below */
+.benefits{position:relative;background:var(--ink);overflow:hidden;padding:120px 0 100px}
+.teafill{position:absolute;left:0;right:0;bottom:0;height:100%;pointer-events:none}
+.teafill svg{position:absolute;left:0;bottom:0;width:100%;height:100%}
+.teafill path{fill:url(#teaG)}
+.ben{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ben > div{background:rgba(28,34,38,.55);backdrop-filter:blur(4px);border:1px solid var(--line);padding:30px 26px}
+.ben .ic{font-size:34px;margin-bottom:10px}
+.ben h4{font:400 32px/1.2 var(--brush);letter-spacing:.04em}
+.ben .en{color:var(--gold2);font-style:italic;margin-bottom:8px}
+.ben p{color:var(--cream);opacity:.85;font-size:16.5px}
+.note{position:relative;font-size:14px;color:var(--cream);opacity:.7;margin-top:26px}
 
-/* visit */
-.visit{background:linear-gradient(180deg,#7f97a4,#4a5d68 55%,var(--ink));padding:130px 0 60px;overflow:hidden}
-.visit-card{background:rgba(28,34,38,.82);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:6px;display:grid;grid-template-columns:1.1fr .9fr}
-.visit-card .l{padding:56px 50px;border-right:1px solid var(--line)}
-.visit-card h2{font-size:clamp(2.4rem,5vw,3.8rem);line-height:1.05;margin:14px 0 24px}
-.visit-card .r{padding:40px 40px}
-.info{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:.92rem}
-.info:first-child{padding-top:0}
-.info .lbl{min-width:90px}
-.info span:last-child{text-align:right}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 26px;border-radius:999px;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;transition:all .3s}
-.btn-c{background:var(--cream);color:var(--ink)}.btn-c:hover{background:var(--gold2)}
-.btn-l{border:1px solid var(--line)}.btn-l:hover{border-color:var(--cream)}
-footer{padding:40px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.74rem;letter-spacing:.14em;color:var(--muted)}
-footer .soc{display:flex;gap:22px;text-transform:uppercase}
-footer .soc a:hover{color:var(--cream)}
-.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.6);transition:transform .3s}
-.wa:hover{transform:scale(1.08)}.wa svg{width:30px;height:30px;fill:#fff}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
+/* 7. visit */
+.visit{position:relative;padding:110px 0 40px;overflow:hidden}
+#leaves2{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.vcard{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:50px;border:1px solid var(--line);padding:50px;background:rgba(36,41,45,.7)}
+.vcard h2{font-size:clamp(44px,6vw,84px);margin-bottom:14px}
+.vcard .l p{color:var(--muted);margin-bottom:24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.info{display:grid;grid-template-columns:90px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+.info .k{color:var(--gold2);font-style:italic}
+footer{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:34px 0 10px;font-size:15px;color:var(--muted)}
+footer a{color:var(--gold2)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
+.wa svg{width:30px;height:30px;fill:#fff}
 
 @media (max-width:980px){
-  .teas{grid-template-columns:repeat(2,1fr)}
-  .craft-grid,.visit-card{grid-template-columns:1fr}
-  .visit-card .l{border-right:0;border-bottom:1px solid var(--line)}
-  .origins,.ben{grid-template-columns:1fr}
-  .nav ul{position:fixed;inset:78px 0 auto;flex-direction:column;gap:0;background:rgba(28,34,38,.96);display:none}
-  .nav ul.open{display:flex}.nav ul a{display:block;padding:18px 5%}
-  .burger{display:block}.nav .wa-mini{display:none}
+  .menu{display:none}
+  .origins{grid-template-columns:1fr}.origin{border-left:0;border-top:1px solid var(--line)}
+  .craft .wrap,.vcard{grid-template-columns:1fr;gap:30px}
+  .cstage{top:calc(var(--hh) + var(--mzbar,0px));height:40vh;z-index:2}
+  .cstep{min-height:44vh}
+  .ben{grid-template-columns:1fr}
 }
 @media (max-width:640px){
-  .teas{grid-template-columns:1fr}
-  .picker{grid-template-columns:1fr;bottom:30px}
-  .picker label{border-right:0;border-bottom:1px solid var(--line)}
-  .picker button{padding:18px}
-  .hero-inner{justify-content:flex-start;padding-top:22vh}
-  .hero-top{top:96px}
-  .visit-card .l,.visit-card .r{padding:34px 24px}
-  .info{flex-direction:column;gap:4px}.info span:last-child{text-align:left}
+  body{font-size:17px}
+  :root{--hh:64px}
+  .brand b{font-size:26px}.brand small{display:none}
+  .nav{gap:10px}.nav .btn{display:none}
+  .picker{flex-wrap:wrap;bottom:16px}.picker label{flex:1 1 45%}.picker button{flex:1 1 100%}
+  .hero-in{padding-bottom:190px}
+  .vcard{padding:28px 22px}
+  .info{grid-template-columns:1fr;gap:2px}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.hero h1 span,.hero .zh-sub,.picker{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<header id="hd">
+<header id="hdr">
   <div class="wrap nav">
-    <a href="#" class="brand"><span class="zh">建恩茶</span><small>JIAN EN</small></a>
-    <ul id="menu">
-      <li><a href="#origins">Origins</a></li>
-      <li><a href="#collection">Collection</a></li>
-      <li><a href="#craft">Craft</a></li>
-      <li><a href="#visit">Visit</a></li>
+    <a href="#top" class="brand"><b>建恩茶</b><small>JIAN EN</small></a>
+    <ul class="menu">
+      <li><a href="#origins" data-en="Origins" data-ms="Asal" data-zh="产地"></a></li>
+      <li><a href="#collection" data-en="Collection" data-ms="Koleksi" data-zh="茶品"></a></li>
+      <li><a href="#craft" data-en="Craft" data-ms="Kraf" data-zh="工艺"></a></li>
+      <li><a href="#visit" data-en="Visit" data-ms="Lawati" data-zh="到店"></a></li>
     </ul>
-    <a class="wa-mini" href="https://wa.me/60146551155?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E5%BB%BA%E6%81%A9%E8%8C%B6" target="_blank" rel="noopener">WhatsApp</a>
-    <button class="burger" aria-label="Menu" onclick="menu.classList.toggle('open')">☰</button>
+    <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ms">BM</button><button data-l="zh">中文</button></div>
+    <a class="btn btn-gold wa-link" href="#" target="_blank" rel="noopener">WhatsApp</a>
   </div>
 </header>
 
-<main>
-<!-- HERO -->
-<section class="hero" id="top">
-  <svg class="mtn m1" data-speed=".15" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true"><path fill="#93a9b5" d="M0 360V230l90-40 70 30 110-120 80 70 60-40 130 130 90-80 120 90 80-60 140-110 110 120 90-50 120 90 110-70 40 30v150z"/></svg>
-  <div class="fog f1"></div>
-  <svg class="mtn m2" data-speed=".3" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true"><path fill="#667f8c" d="M0 360V250l120-60 100 50 160-150 120 110 90-50 150 120 130-130 140 80 110-40 160-90 130 100 130-40v260z"/></svg>
-  <div class="fog f2"></div>
-  <svg class="mtn m3" data-speed=".5" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true"><path fill="#3a4b55" d="M0 360V280l140-40 120 40 150-110 140 120 170-90 160 100 140-70 170 60 130-50 120 40v170z"/><path fill="#2f3e46" d="M0 360v-50l200-20 160 30 240-40 220 40 260-30 200 30 160-20v60z"/></svg>
-  <div class="fog f3"></div>
-  <div class="hero-top"><div class="wrap"><div class="lbl">Fujian Oolong /<b>武夷 · 安溪 · 漳平</b></div><div class="lbl" style="text-align:right">Tea House /<b>Cheras, KL</b></div></div></div>
-  <div class="hero-inner">
-    <h1 class="serif"><span>Taste the</span><span>Mountain Mist</span></h1>
-    <div class="zh-sub zh">一叶闽茶 · 千年真味</div>
+<main id="top">
+<section class="hero" id="hero">
+  <svg class="mtn m1" id="m1" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true"><path fill="#93a9b5" d="M0 360V230l90-40 70 30 110-120 80 70 60-40 130 130 90-80 120 90 80-60 140-110 110 120 90-50 120 90 110-70 40 30v150z"/></svg>
+  <div class="fog f1" id="f1"></div>
+  <svg class="mtn m2" id="m2" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true"><path fill="#6f8794" d="M0 360V250l120-90 90 60 120-120 150 140 90-60 110 80 140-150 120 110 100-50 140 110 120-90 120 80v130z"/></svg>
+  <div class="fog f2" id="f2"></div>
+  <svg class="mtn m3" id="m3" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true"><path fill="#3d4f5a" d="M0 360V270l160-110 120 90 140-130 120 110 170-150 150 140 130-70 160 120 130-90 160 120v100z"/></svg>
+  <canvas id="steam" aria-hidden="true"></canvas><canvas id="leaves" aria-hidden="true"></canvas>
+  <div class="hero-in" id="heroIn">
+    <div class="over" data-en="Fujian oolong, poured in Cheras" data-ms="Oolong Fujian, dihidang di Cheras" data-zh="福建乌龙，在 Cheras 为您冲泡"></div>
+    <h1 class="kt" id="heroH" data-en="Taste the mountain mist." data-ms="Rasai kabus gunung." data-zh="一叶闽茶，千年真味。"></h1>
+    <div class="sub">武夷 · 安溪 · 漳平</div>
   </div>
-  <form class="picker" id="picker" onsubmit="return orderPick(event)">
-    <label><span class="lbl">Tea · 选茶</span>
-      <select id="pTea">
-        <option>武夷山岩茶大红袍 Da Hong Pao</option>
-        <option>武夷山岩茶肉桂 Rou Gui</option>
-        <option>武夷山岩茶水仙 Shui Xian</option>
-        <option>福建省铁观音 Tieguanyin</option>
-        <option>福建省漳平水仙 Zhangping Shuixian</option>
-        <option>还不确定，请推荐 Recommend me</option>
-      </select></label>
-    <label><span class="lbl">Purpose · 用途</span>
-      <select id="pFor">
-        <option>自己喝 For myself</option>
-        <option>送礼 As a gift</option>
-        <option>办公室 For the office</option>
-        <option>新手入门 First time trying</option>
-      </select></label>
-    <button type="submit">Order <span>→</span></button>
+  <form class="picker" id="picker">
+    <label><span data-en="Tea" data-ms="Teh" data-zh="选茶"></span><select id="pTea"></select></label>
+    <label><span data-en="For" data-ms="Untuk" data-zh="用途"></span><select id="pFor"></select></label>
+    <button type="submit" data-en="Ask on WhatsApp" data-ms="Tanya di WhatsApp" data-zh="WhatsApp 询问"></button>
   </form>
-  <div class="scroll-cue"></div>
+  <div class="inkmask" id="ink" aria-hidden="true"><div><div class="zq kt" id="inkH" data-en="Hand-picked rock tea and Tieguanyin." data-ms="Teh batu dan Tieguanyin pilihan." data-zh="精选武夷岩茶与安溪铁观音。"></div><p data-en="The real taste of Fujian oolong, poured for you in Kuala Lumpur." data-ms="Rasa sebenar oolong Fujian, dihidang untuk anda di Kuala Lumpur." data-zh="为您呈现跨越千年的正宗闽茶原味。"></p></div></div>
 </section>
 
-<!-- INTRO -->
-<section class="intro">
+<section class="intro" id="origins">
   <div class="wrap">
-    <div class="vline"></div>
-    <div class="lbl rv">JIAN EN · 建恩茶</div>
-    <div class="zh-quote zh rv">精选武夷岩茶与安溪铁观音，<br>为您呈现跨越千年的正宗闽茶原味。</div>
-    <p class="rv">Hand-picked Wuyi rock tea and Anxi Tieguanyin: the authentic taste of Fujian oolong, poured for you in Kuala Lumpur.</p>
-  </div>
-</section>
-
-<!-- ORIGINS -->
-<section id="origins">
-  <div class="wrap">
-    <div class="origins rv">
-      <div class="origin"><span class="num">01</span><div class="lbl">Origin</div><h3>武夷山</h3><div class="en">Wuyi Mountain</div><p>Home of rock tea: Da Hong Pao, Rou Gui and Shui Xian, known for their deep “rock charm” (岩韵).</p></div>
-      <div class="origin"><span class="num">02</span><div class="lbl">Origin</div><h3>安溪</h3><div class="en">Anxi</div><p>The core growing area of Tieguanyin, famous for its fresh, lingering orchid fragrance.</p></div>
-      <div class="origin"><span class="num">03</span><div class="lbl">Origin</div><h3>漳平</h3><div class="en">Zhangping</div><p>Birthplace of Shuixian pressed into distinctive square cakes, with a bright floral aroma.</p></div>
+    <div class="zq reveal" data-en="Hand-picked rock tea and Tieguanyin." data-ms="Teh batu dan Tieguanyin pilihan." data-zh="精选武夷岩茶与安溪铁观音。"></div>
+    <div class="origins" id="origins3">
+      <div class="origin"><span class="no">01</span><div class="zhn">武夷山</div><div class="en" data-en="Wuyi Mountain" data-ms="Gunung Wuyi" data-zh="Wuyi Mountain"></div><p data-en="Home of rock tea: Da Hong Pao, Rou Gui and Shui Xian, known for their deep “rock charm” (岩韵)." data-ms="Asal teh batu: Da Hong Pao, Rou Gui dan Shui Xian, terkenal dengan “pesona batu” (岩韵) yang mendalam." data-zh="岩茶之乡：大红袍、肉桂、水仙，以深厚的“岩韵”闻名。"></p></div>
+      <div class="origin"><span class="no">02</span><div class="zhn">安溪</div><div class="en" data-en="Anxi" data-ms="Anxi" data-zh="Anxi"></div><p data-en="The core growing area of Tieguanyin, famous for its fresh, lingering orchid fragrance." data-ms="Kawasan utama Tieguanyin, terkenal dengan aroma orkid yang segar dan tahan lama." data-zh="铁观音核心产区，以清新持久的兰花香著称。"></p></div>
+      <div class="origin"><span class="no">03</span><div class="zhn">漳平</div><div class="en" data-en="Zhangping" data-ms="Zhangping" data-zh="Zhangping"></div><p data-en="Birthplace of Shuixian pressed into distinctive square cakes, with a bright floral aroma." data-ms="Tempat asal Shuixian yang ditekan menjadi kek segi empat, dengan aroma bunga yang cerah." data-zh="方饼水仙的发源地，花香高扬。"></p></div>
     </div>
   </div>
 </section>
 
-<!-- COLLECTION -->
 <section class="collection" id="collection">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 class="serif rv">The Collection<span class="zh">茶品系列</span></h2>
-      <p class="rv">Five Fujian oolongs, from fresh and floral to deep and roasted. Tap a style to find your cup.</p>
+  <div class="cwrap" id="cwrap">
+    <div class="wrap">
+      <div class="chead"><h2><span data-en="The collection" data-ms="Koleksi" data-zh="茶品系列"></span><span class="zhn">茶品</span></h2><p data-en="Five Fujian oolongs, from fresh and floral to deep and roasted." data-ms="Lima oolong Fujian, dari segar berbunga hingga pekat dan dipanggang." data-zh="五款福建乌龙，从清香花韵到浓醇炭焙。"></p></div>
+      <div class="filters" id="filters"></div>
     </div>
-    <div class="filters rv" role="group" aria-label="Filter teas">
-      <button class="on" data-f="all">全部 All</button>
-      <button data-f="floral">清香 Floral</button>
-      <button data-f="roast">岩茶 Rock tea</button>
-      <button data-f="gift">送礼 Gift</button>
-      <button data-f="new">入门 Beginner</button>
-    </div>
-    <div class="teas" id="teas"></div>
+    <div class="ttrack" id="ttrack"></div>
   </div>
 </section>
 
-<!-- PROVERB -->
-<section class="proverb">
+<section class="proverb" id="proverb">
   <div class="wrap">
-    <div class="big rv">香不过<em>肉桂</em><br>醇不过<em>水仙</em></div>
-    <p class="rv">“None more fragrant than Rou Gui, none more mellow than Shui Xian.” A Wuyi tea saying.</p>
+    <div class="big" id="big"><span>香</span><span>不</span><span>过</span><em>肉桂</em><br><span>醇</span><span>不</span><span>过</span><em>水仙</em></div>
+    <p data-en="“None more fragrant than Rou Gui, none more mellow than Shui Xian.” A Wuyi tea saying." data-ms="“Tiada yang lebih wangi daripada Rou Gui, tiada yang lebih lembut daripada Shui Xian.” Pepatah teh Wuyi." data-zh="武夷茶谚。"></p>
   </div>
 </section>
 
-<!-- CRAFT -->
 <section class="craft" id="craft">
-  <div class="wrap craft-grid">
-    <div class="craft-img rv"><img src="assets/tea/leaves.webp" alt="Rolled oolong tea leaves in a bamboo basket" loading="lazy"><div class="cap">Traditional craft · 传统工艺</div></div>
+  <div class="wrap">
+    <div class="cstage" id="cstage">
+      <div class="pic on"><img src="assets/tea/leaves.webp" alt="Rolled oolong tea leaves in a bamboo basket" loading="lazy" width="640" height="354"></div>
+      <div class="pic"><img src="assets/tea/da-hong-pao.webp" alt="Da Hong Pao with a clay teapot" loading="lazy" width="1200" height="904"></div>
+      <div class="pic"><img src="assets/tea/tieguanyin.webp" alt="Tieguanyin brewed in glass" loading="lazy" width="1200" height="904"></div>
+      <svg class="blot" viewBox="-100 -100 200 200" aria-hidden="true"><path id="blotPath"/></svg>
+    </div>
     <div>
-      <div class="lbl rv">Why choose us · 为何选择我们</div>
-      <h2 class="serif rv">From mountain<br>to your cup</h2>
-      <ul class="steps">
-        <li class="rv"><span class="n">i.</span><div><h4>原产地直采 · Direct sourcing</h4><p>Every leaf comes from Fujian's core regions: Wuyi Mountain, Anxi and Zhangping.</p></div></li>
-        <li class="rv"><span class="n">ii.</span><div><h4>传统炭焙 · Charcoal roasting</h4><p>Traditional charcoal roasting and handmade methods keep the tea's true flavour (真味).</p></div></li>
-        <li class="rv"><span class="n">iii.</span><div><h4>用心冲泡 · Brew with care</h4><p>Visit our tea house at EkoCheras to taste before you buy, and learn to brew at home.</p></div></li>
-      </ul>
+      <h2 class="reveal" data-en="From mountain to your cup" data-ms="Dari gunung ke cawan anda" data-zh="从山间到杯中"></h2>
+      <div class="cstep"><span class="n">i.</span><h3><span class="zhn">原产地直采</span><span data-en="Direct sourcing" data-ms="Terus dari sumber" data-zh="原产地直采"></span></h3><p data-en="Every leaf comes from Fujian's core regions: Wuyi Mountain, Anxi and Zhangping." data-ms="Setiap daun datang dari kawasan utama Fujian: Gunung Wuyi, Anxi dan Zhangping." data-zh="每一片茶叶都来自福建核心产区：武夷山、安溪与漳平。"></p></div>
+      <div class="cstep"><span class="n">ii.</span><h3><span class="zhn">传统炭焙</span><span data-en="Charcoal roasting" data-ms="Panggang arang" data-zh="传统炭焙"></span></h3><p data-en="Traditional charcoal roasting and handmade methods keep the tea's true flavour (真味)." data-ms="Panggang arang tradisional dan kaedah buatan tangan mengekalkan rasa sebenar teh (真味)." data-zh="传统炭焙与手工制作，保留茶的真味。"></p></div>
+      <div class="cstep"><span class="n">iii.</span><h3><span class="zhn">用心冲泡</span><span data-en="Brew with care" data-ms="Bancuh dengan teliti" data-zh="用心冲泡"></span></h3><p data-en="Visit our tea house at EkoCheras to taste before you buy, and learn to brew at home." data-ms="Lawati rumah teh kami di EkoCheras untuk merasa sebelum membeli, dan belajar membancuh di rumah." data-zh="欢迎到 EkoCheras 茶馆先试再买，学习在家冲泡。"></p></div>
     </div>
   </div>
 </section>
 
-<!-- BENEFITS -->
-<section class="benefits">
+<section class="benefits" id="benefits">
+  <div class="teafill" aria-hidden="true"><svg viewBox="0 0 1440 800" preserveAspectRatio="none"><defs><linearGradient id="teaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d39553"/><stop offset="1" stop-color="#7a3b1c"/></linearGradient></defs><path id="teaPath"/></svg></div>
   <div class="wrap">
-    <div class="ben">
-      <div class="rv"><div class="ic">🍃</div><h4>茶多酚</h4><div class="en">Tea polyphenols</div><p>Oolong naturally contains tea polyphenols, which are antioxidants.</p></div>
-      <div class="rv"><div class="ic">🍵</div><h4>饭后一杯</h4><div class="en">After a meal</div><p>Rou Gui and Da Hong Pao are traditionally enjoyed after rich food for a clean, refreshing finish.</p></div>
-      <div class="rv"><div class="ic">🌿</div><h4>静心</h4><div class="en">A mindful pause</div><p>The slow ritual of brewing is a simple way to slow down and unwind.</p></div>
+    <div class="ben" id="ben">
+      <div><div class="ic">🍃</div><h4>茶多酚</h4><div class="en" data-en="Tea polyphenols" data-ms="Polifenol teh" data-zh="Tea polyphenols"></div><p data-en="Oolong naturally contains tea polyphenols, which are antioxidants." data-ms="Oolong secara semula jadi mengandungi polifenol teh, iaitu antioksidan." data-zh="乌龙茶天然含有茶多酚，是一种抗氧化物。"></p></div>
+      <div><div class="ic">🍵</div><h4>饭后一杯</h4><div class="en" data-en="After a meal" data-ms="Selepas makan" data-zh="After a meal"></div><p data-en="Rou Gui and Da Hong Pao are traditionally enjoyed after rich food for a clean, refreshing finish." data-ms="Rou Gui dan Da Hong Pao biasanya dinikmati selepas makanan berat untuk rasa yang bersih dan segar." data-zh="肉桂与大红袍传统上在油腻饭后饮用，清爽解腻。"></p></div>
+      <div><div class="ic">🌿</div><h4>静心</h4><div class="en" data-en="A mindful pause" data-ms="Rehat yang tenang" data-zh="A mindful pause"></div><p data-en="The slow ritual of brewing is a simple way to slow down and unwind." data-ms="Ritual membancuh yang perlahan ialah cara mudah untuk bertenang." data-zh="慢慢冲泡的过程，是放慢脚步、放松心情的简单方式。"></p></div>
     </div>
-    <p class="small-note">Tea is a food product and is not intended to diagnose, treat or prevent any disease.</p>
+    <p class="note" data-en="Tea is a food product and is not intended to diagnose, treat or prevent any disease." data-ms="Teh ialah produk makanan dan tidak bertujuan untuk mendiagnosis, merawat atau mencegah sebarang penyakit." data-zh="茶为食品，不用于诊断、治疗或预防任何疾病。"></p>
   </div>
 </section>
 
-<!-- VISIT -->
 <section class="visit" id="visit">
+  <canvas id="leaves2" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div class="visit-card rv">
+    <div class="vcard">
       <div class="l">
-        <div class="lbl">Visit the tea house · 欢迎品茶</div>
-        <h2 class="serif">Come for<br>a cup</h2>
-        <p style="color:var(--muted)">Drop by EkoCheras Mall to taste our teas, or WhatsApp us to order. 欢迎到店试茶，或 WhatsApp 订购。</p>
+        <h2 class="kt" id="visitH" data-en="Come for a cup." data-ms="Mari minum secawan." data-zh="来喝一杯茶。"></h2>
+        <p data-en="Drop by EkoCheras Mall to taste our teas, or WhatsApp us to order." data-ms="Singgah di EkoCheras Mall untuk merasa teh kami, atau WhatsApp kami untuk membuat pesanan." data-zh="欢迎到 EkoCheras 商场试茶，或 WhatsApp 订购。"></p>
         <div class="btns">
-          <a class="btn btn-c" href="https://wa.me/60146551155?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AE%A2%E8%B4%AD%E5%BB%BA%E6%81%A9%E8%8C%B6" target="_blank" rel="noopener">WhatsApp Order →</a>
-          <a class="btn btn-l" href="https://www.google.com/maps/search/?api=1&query=EkoCheras+Mall+Jalan+Cheras+Kuala+Lumpur" target="_blank" rel="noopener">Google Maps</a>
+          <a class="btn btn-gold wa-link" href="#" target="_blank" rel="noopener" data-en="Order on WhatsApp" data-ms="Pesan di WhatsApp" data-zh="WhatsApp 订购"></a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=EkoCheras+Mall+Jalan+Cheras+Kuala+Lumpur" target="_blank" rel="noopener">Google Maps</a>
         </div>
       </div>
       <div class="r">
-        <div class="info"><span class="lbl">Address</span><span>Lot F57 &amp; F58, First Floor,<br>EkoCheras Mall, No. 693, Batu 5,<br>Jalan Cheras, 56000 Kuala Lumpur</span></div>
-        <div class="info"><span class="lbl">Phone</span><span><a href="tel:+60146551155">014-655 1155</a></span></div>
-        <div class="info"><span class="lbl">Email</span><span><a href="mailto:midzone8888@gmail.com">midzone8888@gmail.com</a></span></div>
-        <div class="info"><span class="lbl">Follow</span><span><a href="https://www.facebook.com/midzonestore" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/midzone.lifestyle" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@sainty_87" target="_blank" rel="noopener">TikTok</a></span></div>
+        <div class="info"><span class="k" data-en="Address" data-ms="Alamat" data-zh="地址"></span><span id="addr">Lot F57 &amp; F58, First Floor, EkoCheras Mall, No. 693, Batu 5, Jalan Cheras, 56000 Kuala Lumpur</span></div>
+        <div class="info"><span class="k" data-en="Phone" data-ms="Telefon" data-zh="电话"></span><span id="phone">014-655 1155</span></div>
+        <div class="info"><span class="k" data-en="Hours" data-ms="Waktu" data-zh="营业"></span><span data-en="Daily, 10am to 10pm (mall hours)" data-ms="Setiap hari, 10 pagi hingga 10 malam (waktu mall)" data-zh="每天 上午10点至晚上10点（商场时间）"></span></div>
       </div>
     </div>
-    <footer>
-      <div>© <span id="yr">2026</span> JIAN EN 建恩茶 · Website by <a href="https://midzone.lifestyle/" target="_blank" rel="noopener" style="color:var(--gold2)">Midzone Lifestyle</a></div>
-      <div class="soc"><a href="#collection">Collection</a><a href="#visit">Visit</a><a href="#top">Top ↑</a></div>
-    </footer>
+    <footer><div>© <span id="yr">2026</span> JIAN EN 建恩茶. <span data-en="Website by" data-ms="Laman web oleh" data-zh="网站制作："></span> <a href="https://midzone.lifestyle/" target="_blank" rel="noopener">Midzone Lifestyle</a></div></footer>
   </div>
 </section>
 </main>
 
-<a class="wa" href="https://wa.me/60146551155?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E5%BB%BA%E6%81%A9%E8%8C%B6" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.8 5c.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<a class="wa wa-link" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
 
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="fx-kit.js?v=1"></script>
+<script src="site.js?v=1"></script>
 <script>
-const WA='https://wa.me/60146551155?text=';
-const TEAS=[
- {slug:'da-hong-pao',zh:'武夷山岩茶大红袍',en:'Da Hong Pao',origin:'Wuyi Mountain',tag:'国茶经典，醇厚甘爽',desc:'The “soul” of rock tea: rich floral and charcoal aroma with a long, sweet aftertaste.',notes:['Floral','Charcoal','Lingering'],for:'Rock tea beginners & business gifts',f:['roast','gift','new'],c:['#7a3b22','#b5652f']},
- {slug:'rou-gui',zh:'武夷山岩茶肉桂',en:'Rou Gui',origin:'Wuyi Mountain',tag:'霸气辛香，岩韵十足',desc:'Bold and spicy with a sharp cinnamon aroma and a slightly sweet finish.',notes:['Cinnamon','Spicy','Bold'],for:'Seasoned drinkers who love strong rock charm',f:['roast'],c:['#5c2f1d','#9a4a26']},
- {slug:'shui-xian',zh:'武夷山岩茶水仙',en:'Shui Xian',origin:'Wuyi Mountain',tag:'老丛韵味，兰香幽雅',desc:'Soft and mellow with a thick, full body and a gentle orchid scent.',notes:['Mellow','Orchid','Full-bodied'],for:'Those who prefer a smooth, rich brew',f:['roast','gift'],c:['#6a4a2a','#a77a45']},
- {slug:'tieguanyin',zh:'福建省铁观音',en:'Tieguanyin',origin:'Anxi',tag:'七泡有余香，观音韵',desc:'From Anxi\'s core area: tight green leaves and a fresh orchid fragrance that lasts seven infusions.',notes:['Orchid','Fresh','Light'],for:'Everyday drinking & after a rich meal',f:['floral','new'],c:['#3f6b3a','#7aa35a']},
- {slug:'zhangping',zh:'福建省漳平水仙',en:'Zhangping Shuixian',origin:'Zhangping',tag:'方饼乌龙，兰香高扬',desc:'Fujian\'s distinctive square-pressed oolong, with a high, blooming orchid aroma.',notes:['Orchid','Floral','Bright'],for:'Office drinkers & light-tea lovers',f:['floral','gift','new'],c:['#4f6e45','#93ad6a']}
-];
-function art(c){return `<svg viewBox="0 0 200 160"><defs><linearGradient id="g${c[0].slice(1)}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[0]}"/></linearGradient></defs><ellipse cx="100" cy="146" rx="70" ry="8" fill="rgba(0,0,0,.35)"/><path d="M38 70h124l-10 52c-3 16-17 24-32 24H80c-15 0-29-8-32-24z" fill="#efe9de"/><ellipse cx="100" cy="70" rx="62" ry="12" fill="#f7f3ec"/><ellipse cx="100" cy="71" rx="54" ry="9" fill="url(#g${c[0].slice(1)})"/><path d="M162 82c18 0 22 22 4 30" fill="none" stroke="#efe9de" stroke-width="7" stroke-linecap="round"/><path d="M84 50c-6-10 6-16 0-28M100 46c-6-10 6-16 0-28M116 50c-6-10 6-16 0-28" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="2.5" stroke-linecap="round"/><path d="M140 30c14-14 34-8 38 4-14 10-30 10-38-4z" fill="${c[1]}"/><path d="M140 30c12 2 26 2 38 4" stroke="${c[0]}" stroke-width="1.5" fill="none"/></svg>`}
-document.getElementById('teas').innerHTML=TEAS.map((t,i)=>`
- <article class="tea rv" data-f="${t.f.join(' ')}">
-  <div class="tea-top"><span>${t.origin}</span><span>0${i+1}</span></div>
-  <div class="tea-img"><div class="art">${art(t.c)}</div><img src="assets/tea/${t.slug}.webp" alt="${t.en} oolong tea" loading="lazy" onerror="this.remove()" style="position:relative"></div>
-  <div class="tea-body">
-   <h3>${t.zh}</h3><div class="en">${t.en}</div>
-   <div class="tag">「${t.tag}」</div>
-   <p>${t.desc}</p>
-   <div class="notes">${t.notes.map(n=>`<span>${n}</span>`).join('')}</div>
-   <div class="row"><span>Suited for</span><span>${t.for}</span></div>
-   <a class="order" href="${WA+encodeURIComponent('你好，我想了解 '+t.zh+' ('+t.en+') 的价格')}" target="_blank" rel="noopener"><span>Ask price · 询价</span><i>→</i></a>
-  </div>
- </article>`).join('');
-// filters
-document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
-  document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
-  const f=b.dataset.f;
-  document.querySelectorAll('.tea').forEach(t=>t.classList.toggle('hide',f!=='all'&&!t.dataset.f.split(' ').includes(f)));
-});
-// picker -> WhatsApp
-function orderPick(e){e.preventDefault();
-  const msg='你好，我想了解：'+document.getElementById('pTea').value+'｜用途：'+document.getElementById('pFor').value;
-  window.open(WA+encodeURIComponent(msg),'_blank','noopener');return false}
-// header + parallax
-const hd=document.getElementById('hd'),menu=document.getElementById('menu'),mtns=[...document.querySelectorAll('.mtn')];
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-addEventListener('scroll',()=>{hd.classList.toggle('s',scrollY>40);
-  if(!reduce&&scrollY<innerHeight)mtns.forEach(m=>m.style.transform=`translateY(${scrollY*m.dataset.speed}px)`)},{passive:true});
-menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
-document.getElementById('yr').textContent=new Date().getFullYear();
-// reveal
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
-  const sib=[...e.target.parentElement.children].filter(c=>c.classList.contains('rv'));
-  e.target.style.transitionDelay=(Math.max(sib.indexOf(e.target),0)%3)*.12+'s';
-  e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* Midzone demo personaliser settings: open with ?d=<demo code> to show one prospect's details (see personalize.js) */
+window.MZ_DEMO = {
+  api: ["https://go.midzone.lifestyle/api/public/demo", "https://midzone-backoffice.pages.dev/api/public/demo"],
+  brands: ["JIAN EN 建恩茶", "建恩茶", "JIAN EN"],
+  logoText: "header .brand b",
+  logoTextStyle: "font-family:var(--serif);font-size:clamp(17px,4vw,24px);line-height:1.1;max-width:min(52vw,420px);display:inline-block",
+  address: "#addr", phone: "#phone",
+  barFixed: true,
+  langButtons: '.lang button[data-l="{l}"]'
+};
 </script>
+<script src="personalize.js?v=6"></script>
 </body>
 </html>
