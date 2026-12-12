@@ -34,7 +34,7 @@
 
   // ---------- kinetic type: wrap words (characters for Chinese) ----------
   function split(el, lang) {
-    const text = el.textContent, parts = lang === 'zh' ? [...text] : text.split(/(\s+)/);
+    const text = el.textContent, parts = lang === 'zh' ? [...text].reduce((a, c) => { if (a.length && /[，。、！？；：,.!?;:」』）》%]/.test(c)) a[a.length - 1] += c; else a.push(c); return a; }, []) : text.split(/(\s+)/);
     el.innerHTML = parts.map(p => /^\s+$/.test(p) ? p : `<span class="w"><span class="wi">${p.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</span></span>`).join('');
   }
 
@@ -168,7 +168,7 @@
       return swap(en);
     }
     const ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
-    const skip = n => { const p = n.parentNode; return !p || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(p.nodeName) || (p.closest && p.closest('.kt,.mz-bar,[data-noi18n]')); };
+    const skip = n => { const p = n.parentNode; return !p || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(p.nodeName) || (p.closest && p.closest('.kt,.mz-bar,[data-noi18n],[data-zh]')); };
     function doText(n) {
       if (skip(n)) return;
       if (n.__out === undefined || n.nodeValue !== n.__out) { // new or changed by the page: remember its English
@@ -180,6 +180,11 @@
     }
     function doEl(el) {
       if (el.closest && el.closest('[data-noi18n],.mz-bar')) return;
+      if (el.dataset && el.dataset.zh != null && !el.classList.contains('kt')) { // whole-element translation (markup allowed)
+        if (el.__enh == null) el.__enh = el.innerHTML;
+        const html = lang === 'en' ? el.__enh : (el.dataset[lang] ?? el.__enh); const out = window.MZ_SWAP ? window.MZ_SWAP(html) : html;
+        if (el.innerHTML !== out) el.innerHTML = out; el.__outh = out; return;
+      }
       el.__ena = el.__ena || {}; el.__outa = el.__outa || {};
       for (const a of ATTRS) { const v = el.getAttribute(a); if (v == null) continue;
         if (el.__outa[a] !== v) el.__ena[a] = norm(v);
